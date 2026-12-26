@@ -46,4 +46,3 @@ A study is included only when it is primary MDRE or architecture-recovery resear
 
 Per-database search-hit counts from the original searches were not retained and are marked as not recorded.
 
-Earlier extraction and chart files are kept in `archive/`.
