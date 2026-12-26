@@ -1,6 +1,13 @@
-# MDRE replication package
+# MDRE systematic review references
 
-This folder is the revised replication package for the MDRE systematic literature review.
+Replication package for:
+
+**Model-Driven Reverse Engineering for Software Migration and Modernization: A Systematic Literature Review (2015–2025)**
+
+## Main files
+
+- `MDRE_replication_rules.xlsx` — included studies, excluded records, screening audit, coding rules, and search strings
+- `csv/` — the same main tables as CSV
 
 ## Current included set
 
@@ -9,11 +16,6 @@ This folder is the revised replication package for the MDRE systematic literatur
 - Included studies after the rule check: 20
 
 A study is included only when it is primary MDRE or architecture-recovery research, peer-reviewed, published from January 2015 to March 2025, and confirmed by bibliographic metadata.
-
-## Files
-
-- `MDRE_replication_rules.xlsx` — workbook with all sheets
-- `csv/` — included studies, excluded records, screening audit, quality-assessment sheet, and summary
 
 ## Sheets in `MDRE_replication_rules.xlsx`
 
@@ -41,3 +43,7 @@ A study is included only when it is primary MDRE or architecture-recovery resear
 - Wrong DOIs are corrected only when the replacement record matches the study.
 - Unconfirmed records, including IDs 21 and 103, are excluded rather than guessed.
 - Search-hit counts, full-text quality scores, technique frequencies, and challenge frequencies are not invented.
+
+Per-database search-hit counts from the original searches were not retained and are marked as not recorded.
+
+Earlier extraction and chart files are kept in `archive/`.
