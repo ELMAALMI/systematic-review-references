@@ -1,10 +1,10 @@
 Item,Value
 Source extraction rows,150
-Former manuscript filter,97
-Included studies after rule check,20
-Excluded or not retained,130
-Search hit counts recorded,No
-Full-text quality assessment completed,No
-Technique counts recomputed from full text,No
-Challenge counts recomputed from full text,No
-Manuscript tables still use former n=97,"Yes, until the paper is updated to this included set"
+Synthesis corpus used in the article,97
+Publication window,January 2015–March 2025
+Corpus rule,Year 2015-2025 and Category != Systematic Review
+Foundation 2015-2020,59
+Growth 2021-2023,22
+Emerging AI/LLM 2024-March 2025,16
+Journal,51
+Conference,42

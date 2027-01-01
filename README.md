@@ -1,48 +1,22 @@
-# MDRE systematic review references
+# MDRE replication package
 
-Replication package for:
+This package lists the **97 primary studies** used in the article.
 
-**Model-Driven Reverse Engineering for Software Migration and Modernization: A Systematic Literature Review (2015–2025)**
+## Files
 
-## Main files
+- `MDRE_97_studies.xlsx` — included studies, records outside the 97-study corpus, and descriptive counts
+- `csv/included_studies.csv` — the 97 studies
+- `csv/records_not_in_97.csv` — source rows that are not in the article corpus
+- `csv/summary.csv` — corpus counts
 
-- `MDRE_replication_rules.xlsx` — included studies, excluded records, screening audit, coding rules, and search strings
-- `csv/` — the same main tables as CSV
+## Corpus rule
 
-## Current included set
+A study is in the article corpus when it is in `data/source/MDRE_Papers.xlsx`, published from 2015 to 2025, and not categorised as a systematic review. That filter yields 97 studies:
 
-- Source extraction rows: 150
-- Former manuscript filter: 97
-- Included studies after the rule check: 20
+- Foundation, 2015–2020: 59
+- Growth, 2021–2023: 22
+- Emerging AI/LLM, 2024–March 2025: 16
+- Journal: 51
+- Conference: 42
 
-A study is included only when it is primary MDRE or architecture-recovery research, peer-reviewed, published from January 2015 to March 2025, and confirmed by bibliographic metadata.
-
-## Sheets in `MDRE_replication_rules.xlsx`
-
-| Sheet | Content |
-|-------|---------|
-| README | How to read the file |
-| Summary | Counts and unfinished checks |
-| Eligibility_rules | Inclusion and exclusion rules |
-| Included_studies | The 20 retained studies with verified metadata |
-| Decision_counts | Decision frequencies |
-| Descriptive_counts | Counts computed only from the included studies |
-| Screening_audit | All 150 source rows with the decision |
-| Excluded_records | Rows not included, with the reason |
-| Related_reviews | Prior reviews kept for related work only |
-| Coding_dictionary | Publication type, automation, evaluation, tools, relevance |
-| QA_rubric | Full-text quality criteria |
-| QA_pending | Blank score sheet; full-text assessment is not done |
-| Search_strings | Original concepts and the revised validation string |
-| Search_hits | Per-database hits marked not recorded |
-
-## Rules applied
-
-- Secondary reviews, standards, and background sources are not primary studies.
-- Preprints are not treated as peer-reviewed.
-- Wrong DOIs are corrected only when the replacement record matches the study.
-- Unconfirmed records, including IDs 21 and 103, are excluded rather than guessed.
-- Search-hit counts, full-text quality scores, technique frequencies, and challenge frequencies are not invented.
-
-Per-database search-hit counts from the original searches were not retained and are marked as not recorded.
-
+The earlier 20-study rule-check package is kept in `../replication_20/` and is not the article corpus.
